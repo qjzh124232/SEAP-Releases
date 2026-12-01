@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.35",
-    "bytes": 194430088,
-    "sha256": "1a0f5ece9b828eefdb4bd8d78161bbb9549afa2bd78ee6946d01783d8fee2602",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.35/SEAP-0.1.0-alpha.35-Setup.exe",
-    "notes": "支持从项目技能新建成长候选、查看候选历史版本。升级前自动备份，安装完成后重新打开工作台。"
+    "version": "0.1.0-alpha.36",
+    "bytes": 194433463,
+    "sha256": "b53f62bb79f5e88ecf592bde0c6ce6aaf4fa0fd6a98a47725389938ceb8c0459",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.36/SEAP-0.1.0-alpha.36-Setup.exe",
+    "notes": "项目成长候选支持工具依赖声明、知识引用，以及采纳经验前的结论和适用条件对比。升级前自动备份，安装完成后重新打开工作台。"
   },
-  "signature": "frsscupFstBNKD8pKHDSNNGQTtC7h8nT4Fnvz2IZr/2TWayVuuJx9I671VPSgz8kAh4ozRyeYrUzAz8kvpcNAg=="
+  "signature": "x2tcF4ADLaWHPZIJcMkTFK1/fdqagXZahcboxNafRUwyZ/9oil/GI0aUMJZYgz+23OIPIc1rlZXvqS6uyozlAw=="
 }
