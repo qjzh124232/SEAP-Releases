@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.41",
-    "bytes": 194439960,
-    "sha256": "60452b5b68665cd11c485653218010bee9be5697bd9d1bab475c8c9cebfc410d",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.41/SEAP-0.1.0-alpha.41-Setup.exe",
-    "notes": "可逐版查看成长候选的经验、适用条件和证据，并核对手动知识来源的新增、沿用与移除。"
+    "version": "0.1.0-alpha.42",
+    "bytes": 194440476,
+    "sha256": "12e1bf8f05b5f2f1266057926d5ace8742f7fa4c56eaf144f0825148d10e600b",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.42/SEAP-0.1.0-alpha.42-Setup.exe",
+    "notes": "候选历史支持「只看本版变化」。点击候选缺项可定位具体工具，也可选择并保存项目技能的指定版本。"
   },
-  "signature": "tI1qH07nwAYDjOL0m9CnomsRAz1ppWfL/cbBfdQT0wATuszRzcIh+8EE/VDM2wsu4UJ/pJKK1sS952SaCpU8Bg=="
+  "signature": "AUi9NqHQ2JBT8O6NxZXpStBIzMhJ9hxSQUSfsV518w/JHrfKlTDnViY26kczy4VZ2eKRGH+4ZEUfekmMhbzJDg=="
 }
