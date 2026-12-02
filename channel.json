@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.39",
-    "bytes": 194439644,
-    "sha256": "a53186d1edcc0b474fc32a886652d6f32d051b8a5926cd3cb598361b5462a9e8",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.39/SEAP-0.1.0-alpha.39-Setup.exe",
-    "notes": "项目知识版本已绑定时会标记并禁选。刷新同一候选修订会保留预览；另一窗口把候选升版后，旧确认入口随之失效。升级前自动备份，重启后可继续使用原项目。"
+    "version": "0.1.0-alpha.40",
+    "bytes": 194439725,
+    "sha256": "b506035cbf5a41781e65ea39c0e5ab3c13b45e0a92dce61887685a45bd410f0a",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.40/SEAP-0.1.0-alpha.40-Setup.exe",
+    "notes": "成长候选可查看已绑定知识版本的出处和适用内容。在版本记录中，可核对相邻修订的知识引用、技能换版及工具依赖变化。"
   },
-  "signature": "H8wejwgdqP4UQR7HhVdgZzK8CZtFrYqA626yEh//HZy+veyyH1Goe+iXh9uFkq3Onso2cFq+WWpcLEdZB4YwCQ=="
+  "signature": "uyKn02ItSFkRI/yEVI6U+QdRCHmEMr9LyYu+erRKmFODcRfWRTBClzOR1HkB3Q7OCqHWP1OvQQp5nvNEMLDdBA=="
 }
