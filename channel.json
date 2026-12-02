@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.40",
-    "bytes": 194439725,
-    "sha256": "b506035cbf5a41781e65ea39c0e5ab3c13b45e0a92dce61887685a45bd410f0a",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.40/SEAP-0.1.0-alpha.40-Setup.exe",
-    "notes": "成长候选可查看已绑定知识版本的出处和适用内容。在版本记录中，可核对相邻修订的知识引用、技能换版及工具依赖变化。"
+    "version": "0.1.0-alpha.41",
+    "bytes": 194439960,
+    "sha256": "60452b5b68665cd11c485653218010bee9be5697bd9d1bab475c8c9cebfc410d",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.41/SEAP-0.1.0-alpha.41-Setup.exe",
+    "notes": "可逐版查看成长候选的经验、适用条件和证据，并核对手动知识来源的新增、沿用与移除。"
   },
-  "signature": "uyKn02ItSFkRI/yEVI6U+QdRCHmEMr9LyYu+erRKmFODcRfWRTBClzOR1HkB3Q7OCqHWP1OvQQp5nvNEMLDdBA=="
+  "signature": "tI1qH07nwAYDjOL0m9CnomsRAz1ppWfL/cbBfdQT0wATuszRzcIh+8EE/VDM2wsu4UJ/pJKK1sS952SaCpU8Bg=="
 }
