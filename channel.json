@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.46",
-    "bytes": 194444564,
-    "sha256": "3c7361005e407cf12754c1bfd3ef727e483de2d52151e70ea1ef6a9b20a53c52",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.46/SEAP-0.1.0-alpha.46-Setup.exe",
-    "notes": "在候选历史中可查看原任务和独立复核，核对当时绑定的知识版本，并查看换绑前后两个技能版本各自的执行步骤。"
+    "version": "0.1.0-alpha.47",
+    "bytes": 194444760,
+    "sha256": "772fe703db7e5c197498b42456b8693395a260c05b708d3403b380c4f29e015b",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.47/SEAP-0.1.0-alpha.47-Setup.exe",
+    "notes": "浏览候选历史时，上下翻页会跳过缺失修订。读取失败时可以返回刚才核对的版本，也可以从旧版直接回到最新版。"
   },
-  "signature": "VF2iYtkVl6+fsuNy9VqFDeyjSrf7lmZlWKdouLG6W6HJYcDMXwRY4519oOzCBz+Z1QVqq0p+FWhfR31z6dP+DQ=="
+  "signature": "IL03cjZul/egwNCMhkR8yUPjhBUe7AEUb45heJiviAkjwAbLy4cppnYlIT2PeqAfikO4t0SPyAyiYNsI6CnGBg=="
 }
