@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.43",
-    "bytes": 194442660,
-    "sha256": "4161f2f9c1eb828a7d71a332e041ae3b68d46a194b1f4430ce4491d68e8a2d93",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.43/SEAP-0.1.0-alpha.43-Setup.exe",
-    "notes": "从成长候选的缺项可选择知识版本、查看任务验证依据；在冲突处理记录中可追溯每次决定的理由与新增证据。"
+    "version": "0.1.0-alpha.44",
+    "bytes": 194444035,
+    "sha256": "044b1e5505737aeb7470de15d2471c28cf856ab63fd27bab30a54d21cc580f45",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.44/SEAP-0.1.0-alpha.44-Setup.exe",
+    "notes": "从冲突时间线可打开对应的候选修订，任选两个处理版本对比结论和理由，并展开查看中间处理记录及新增证据。"
   },
-  "signature": "XHBQCaZdD3RmMiu35bL/HaBEWJPiv7gVV+w+rLAIMl8jvwxI2S7m9o7999SKyHPgLkIl7s2/BCq6u0j5ahyTCg=="
+  "signature": "49eVFGRN9Dgfyk+gs4obX/AJJP32n3NR/uDqzYI+H1ciyB4UBs6e7NdYzw1Ex/ZQvFY1cJOMiDVivgOFxALEAw=="
 }
