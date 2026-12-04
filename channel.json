@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.47",
-    "bytes": 194444760,
-    "sha256": "772fe703db7e5c197498b42456b8693395a260c05b708d3403b380c4f29e015b",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.47/SEAP-0.1.0-alpha.47-Setup.exe",
-    "notes": "浏览候选历史时，上下翻页会跳过缺失修订。读取失败时可以返回刚才核对的版本，也可以从旧版直接回到最新版。"
+    "version": "0.1.0-alpha.48",
+    "bytes": 194445060,
+    "sha256": "952b0b010626f1f98124c1d5209fdff78c2857892f2069d628f2d6ebc46c26f6",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.48/SEAP-0.1.0-alpha.48-Setup.exe",
+    "notes": "候选历史支持按主题、适用条件、结论、来源项目和证据编号搜索，显示当前修订中的匹配条数并高亮命中原文。"
   },
-  "signature": "IL03cjZul/egwNCMhkR8yUPjhBUe7AEUb45heJiviAkjwAbLy4cppnYlIT2PeqAfikO4t0SPyAyiYNsI6CnGBg=="
+  "signature": "COQIdpaP6GVq/trZgqMCH9a9jnoKaLTQpS2GcNGYDYlH2g/HYwlFz//Dy9Ft9xVI/UZljxeW2umrA7aAGlo0Dg=="
 }
