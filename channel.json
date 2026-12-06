@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.54",
-    "bytes": 194452047,
-    "sha256": "224d5e31aea8ed03a2f841a6db26304e536adf43a4d89ff528e1c9353e66215a",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.54/SEAP-0.1.0-alpha.54-Setup.exe",
-    "notes": "候选资产按来源项目核对，知识版本支持显式解除或更换，保留原修订。"
+    "version": "0.1.0-alpha.57",
+    "bytes": 194460519,
+    "sha256": "c201ac6cec7d870550c23768aba9dc1613b5d514a2b7eb5f07502ca8fb20db24",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.57/SEAP-0.1.0-alpha.57-Setup.exe",
+    "notes": "内部隔离验收：技能归档与历史任务恢复"
   },
-  "signature": "DzXUBdGrwM9gNJN5jtcmZE518YZOx8wKDfh+0+78talpxBKuFRW2EIlMOahW5aogrNE9IhViIeWxykYVVTBXDw=="
+  "signature": "MJeSveN/OvmPNqWq1pqORKAVtJKLNMYgMmfvi+B8WNqJgQRjdSNl4A6WlpV6VXeMRgjR+eVa2YcZtbxFm5JODA=="
 }
