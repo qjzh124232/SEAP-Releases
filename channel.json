@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.52",
-    "bytes": 194447621,
-    "sha256": "d040d7184868516eb04fabe5009cfa1722d729a5d78ca6ee09eaa09f1ed77c99",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.52/SEAP-0.1.0-alpha.52-Setup.exe",
-    "notes": "alpha.51 应用内离线升级验收"
+    "version": "0.1.0-alpha.53",
+    "bytes": 194448480,
+    "sha256": "5060f2c4e43df8ed85757037b913f95ce5bb8f1b74928e7aa3583aeeef91c21f",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.53/SEAP-0.1.0-alpha.53-Setup.exe",
+    "notes": "alpha.53 内部候选隔离验收"
   },
-  "signature": "TB+GNsG0lzP/ayKi57asTZ9in4HCDOxAPRmPhYD0JZ1LtvKewKnzNsi2C4+CjbhREdoKXpjWXJXWc0Mv3HtHCw=="
+  "signature": "FJdEWMZkBBNgfJcTcsXeoCDEMDhLWMnLJPYm4lYbOD4yPXJcS9pUKIogudYS3NKcO8a89JCTWd/XlV1tblZhBA=="
 }
