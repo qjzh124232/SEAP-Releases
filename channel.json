@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.49",
-    "bytes": 194445238,
-    "sha256": "c802a1b7222080f5b782dc37c2d50e77480d815151761347d4d39ba9e0cae495",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.49/SEAP-0.1.0-alpha.49-Setup.exe",
-    "notes": "在候选历史中选中一条经验即可跨版本核对。同一证据下的不同经验可分别追踪，返回列表时恢复原版本、搜索词和筛选条件。"
+    "version": "0.1.0-alpha.52",
+    "bytes": 194447621,
+    "sha256": "d040d7184868516eb04fabe5009cfa1722d729a5d78ca6ee09eaa09f1ed77c99",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.52/SEAP-0.1.0-alpha.52-Setup.exe",
+    "notes": "alpha.51 应用内离线升级验收"
   },
-  "signature": "maczyaeXeFDYXslCv4s6XRfg5tabQldplxIsmxJA2lUjCs1pKHMTcSINqcu5F88ACcjcxi/qQOIm/INwD+dODg=="
+  "signature": "TB+GNsG0lzP/ayKi57asTZ9in4HCDOxAPRmPhYD0JZ1LtvKewKnzNsi2C4+CjbhREdoKXpjWXJXWc0Mv3HtHCw=="
 }
