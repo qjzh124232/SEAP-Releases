@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.60",
-    "bytes": 194466180,
-    "sha256": "1fecaa54642e38bf12c1a680cd49bac77077e1b1a523bfb2a87bfc6583434454",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.60/SEAP-0.1.0-alpha.60-Setup.exe",
-    "notes": "技能目录支持按来源搜索和归档状态筛选，切换卡片与表格时保留筛选条件。"
+    "version": "0.1.0-alpha.61",
+    "bytes": 194466154,
+    "sha256": "f72345ebb78dfa3a31703f9b0c6d1b58cf4d2fb4c058edc602a3e64b7fc77beb",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.61/SEAP-0.1.0-alpha.61-Setup.exe",
+    "notes": "通用技能库可按 Git 导入、项目提升或本机新建筛选，支持组合关键词和归档状态，并可一键清除筛选。"
   },
-  "signature": "RRv/Bi9schK/0Hxb/DcYFFKp513eTGWfzMeMFWpNX6mqFhLdrygorzXlBJXiROySk9oAmnfwVFEzm9dw8dpGAQ=="
+  "signature": "C0TEIaY15cWzkjXWT+43/uvPVvmJ+WQ3PF82dICxQ/6+8enBL5JCNcr8fG6cR46q6VGbDp7q5mVUrog+/lq6Bw=="
 }
