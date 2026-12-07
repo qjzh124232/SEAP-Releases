@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.61",
-    "bytes": 194466154,
-    "sha256": "f72345ebb78dfa3a31703f9b0c6d1b58cf4d2fb4c058edc602a3e64b7fc77beb",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.61/SEAP-0.1.0-alpha.61-Setup.exe",
-    "notes": "通用技能库可按 Git 导入、项目提升或本机新建筛选，支持组合关键词和归档状态，并可一键清除筛选。"
+    "version": "0.1.0-alpha.62",
+    "bytes": 194466560,
+    "sha256": "2b57c3dea62b20f2c0d4acb7619d56e882e2643cf1d57040fb3ce3438ac9c2c3",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.62/SEAP-0.1.0-alpha.62-Setup.exe",
+    "notes": "项目技能和通用技能支持历史版本对比，可查看与最新已载入版本之间的名称和多行步骤变化。"
   },
-  "signature": "C0TEIaY15cWzkjXWT+43/uvPVvmJ+WQ3PF82dICxQ/6+8enBL5JCNcr8fG6cR46q6VGbDp7q5mVUrog+/lq6Bw=="
+  "signature": "10Foh16C4vw4LXPLyEgKUji8dl4NioiCwNf0Y+SOCZyhJf4e40DXJxADONSdX62Sn2DEXVkgVA0EKzktmFtsBg=="
 }
