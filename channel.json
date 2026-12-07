@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.58",
-    "bytes": 194465271,
-    "sha256": "3731549f4dbdbc2b80f1e633cdd824cb781dcb72e76baca5597ed013bca5aa91",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.58/SEAP-0.1.0-alpha.58-Setup.exe",
-    "notes": "支持从 GitHub 导入通用技能，各项目可按版本选用。"
+    "version": "0.1.0-alpha.59",
+    "bytes": 194466158,
+    "sha256": "068110488080704c8c482802f24fde6ad1c23fd6cff94a872c82547042ad84e3",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.59/SEAP-0.1.0-alpha.59-Setup.exe",
+    "notes": "Git 技能更新前可对比名称和步骤，历史版本可恢复为新版。"
   },
-  "signature": "PnR831DZM61HrYcCw3pSPsu6iQNcQT7MGAgcxwvpU1TjS4QqJikodoG3P70gCMAS9Anr02+qynic1nH1tI7BBw=="
+  "signature": "uVuN+1DfERKU5IneCWNHQLVF/pNf9UJ4ikoNOzfwuv5sKgu46akPswea0hDYwnGPwS6rqDo5aS2zR2S6bHXFAg=="
 }
