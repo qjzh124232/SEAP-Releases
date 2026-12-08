@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.65",
-    "bytes": 194473269,
-    "sha256": "4299367aab9f20221feba106ec51f324f95da31fea9f05a83f7486b8e8afed40",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.65/SEAP-0.1.0-alpha.65-Setup.exe",
-    "notes": "编辑项目技能和通用技能时，可在保存前查看名称和多行执行步骤的变化。改回原文后，差异自动消失。"
+    "version": "0.1.0-alpha.66",
+    "bytes": 194473465,
+    "sha256": "5edbe1e193d6728f3e055dd32be33485eacbd74c8d2d48addf7f0f7f87a35fa5",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.66/SEAP-0.1.0-alpha.66-Setup.exe",
+    "notes": "编辑项目技能或通用技能时，可单独撤回名称或执行步骤，保留另一项修改。全部撤回后，草稿差异收起。"
   },
-  "signature": "eODrROuv86RIdpZTPSnn2wqd46c4enx+m4rqfRSpY5Qm8yEvRtRP3iILSHtSz1kWUXyaXxCozKZcYRrCJmIzBQ=="
+  "signature": "v4nS/iqSp2U0WStCta/u9+RDdXBG+0fvoq4VzwsX1+ECDvJ3ucYKotdKGDDCcNQFbJBeO37uUsdBgORBETmlBQ=="
 }
