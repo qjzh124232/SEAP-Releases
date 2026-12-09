@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.66",
-    "bytes": 194473465,
-    "sha256": "5edbe1e193d6728f3e055dd32be33485eacbd74c8d2d48addf7f0f7f87a35fa5",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.66/SEAP-0.1.0-alpha.66-Setup.exe",
-    "notes": "编辑项目技能或通用技能时，可单独撤回名称或执行步骤，保留另一项修改。全部撤回后，草稿差异收起。"
+    "version": "0.1.0-alpha.67",
+    "bytes": 194475361,
+    "sha256": "09f76f346fcb5acccbf10dd98e38ca132fd1728f4837234790cb81b37843747f",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.67/SEAP-0.1.0-alpha.67-Setup.exe",
+    "notes": "项目技能和通用技能库都支持继续编辑草稿。在同一窗口关闭编辑抽屉后，即使搜索结果为空，点击「继续编辑草稿」仍可找回未保存的名称和多行步骤，并保留搜索词。撤回全部改动后，该入口收起。"
   },
-  "signature": "v4nS/iqSp2U0WStCta/u9+RDdXBG+0fvoq4VzwsX1+ECDvJ3ucYKotdKGDDCcNQFbJBeO37uUsdBgORBETmlBQ=="
+  "signature": "qnzIjGMhRL8qNTFWj14bdewsCWqTxxhJhrLRu0ZZupCX9e389qtzRtSbfIpw7ikIzedqqc3vVo21nSf75ranCA=="
 }
