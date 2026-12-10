@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.67",
-    "bytes": 194475361,
-    "sha256": "09f76f346fcb5acccbf10dd98e38ca132fd1728f4837234790cb81b37843747f",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.67/SEAP-0.1.0-alpha.67-Setup.exe",
-    "notes": "项目技能和通用技能库都支持继续编辑草稿。在同一窗口关闭编辑抽屉后，即使搜索结果为空，点击「继续编辑草稿」仍可找回未保存的名称和多行步骤，并保留搜索词。撤回全部改动后，该入口收起。"
+    "version": "0.1.0-alpha.68",
+    "bytes": 194477118,
+    "sha256": "392e182e320e68b6ccf73a37949e3ba605f417a5d150d59960a8fa915cab9a84",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.68/SEAP-0.1.0-alpha.68-Setup.exe",
+    "notes": "项目技能和通用技能库支持放弃未保存的草稿。取消时保留名称和多行步骤，确认后已有技能恢复到原版本，新建表单清空，目录中的「继续编辑草稿」入口随之收起。"
   },
-  "signature": "qnzIjGMhRL8qNTFWj14bdewsCWqTxxhJhrLRu0ZZupCX9e389qtzRtSbfIpw7ikIzedqqc3vVo21nSf75ranCA=="
+  "signature": "EzMJBkuBgKmYEtjNfByC2cbfh7thYWPClvtUMshQulP8KY06rBN+rg/cnVogAeIbLHyiecunNcbp4ocXVgQdDg=="
 }
