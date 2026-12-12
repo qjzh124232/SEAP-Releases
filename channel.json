@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.71",
-    "bytes": 194480129,
-    "sha256": "359860f8b7ad198c25ed168964711369a836ce83ba7e66b1c9be80b1c8978c8f",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.71/SEAP-0.1.0-alpha.71-Setup.exe",
-    "notes": "编辑项目技能或通用技能时，可以查看旧版本，再回到原草稿继续修改。查阅历史时关闭抽屉，也可从目录点击「继续编辑草稿」找回未保存的名称和多行步骤。支持从 alpha.70 在应用内手动升级。"
+    "version": "0.1.0-alpha.72",
+    "bytes": 194480395,
+    "sha256": "a6986ff43707fc5d0ea8a17924c85ffee2f9e1a7165549f8d7b06f46a1015549",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.72/SEAP-0.1.0-alpha.72-Setup.exe",
+    "notes": "编辑项目技能或通用技能时，切换技能或新建前会提示保留或放弃草稿。取消切换会保留名称和多行步骤；确认切换后，如果目标读取失败，仍可继续编辑原草稿。支持从 alpha.71 在应用内手动升级。"
   },
-  "signature": "m+UA3UGWtULJ9zqWw/pUMP1a1zH36BqdPmxccG43tZ5s9/bRqipc1HUwoy28ygM2PDIWkcWpoWNJxrPPlJFHAw=="
+  "signature": "016GdNGxLJlNJeVLXOJgbVjPXnyv0P6+BCLpu80oVOoWSbo54VsdwOzGJPb+y3XPtM/HCApn91RdM3GKdYUtAQ=="
 }
