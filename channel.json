@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.69",
-    "bytes": 194478204,
-    "sha256": "118e79279cd95d961746b74ecf4dbf47b623f895a497b51dc6a7e6f893fcdfdf",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.69/SEAP-0.1.0-alpha.69-Setup.exe",
-    "notes": "技能草稿支持另存为新技能。项目技能或通用技能发生保存冲突时，可以保留名称和多行步骤，点击「草稿另存为新技能」，再点击保存即可创建独立版本。"
+    "version": "0.1.0-alpha.70",
+    "bytes": 194479100,
+    "sha256": "b25d9b00e2176c109b2e5d6ddf2fdd09536035c0b0cec42ebc82a7a0f5bd728b",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.70/SEAP-0.1.0-alpha.70-Setup.exe",
+    "notes": "项目技能和通用技能有未保存的修改时，载入最新版本前可以选择继续编辑或确认替换。读取失败或未找到版本时，草稿名称和多行步骤都会保留。支持从 alpha.69 在应用内手动升级。"
   },
-  "signature": "z7iW5/jVTsTxUqg7NvUyE5srg4lnPb9bg10RAzu5Ssuz7YOtX6crsc3RxN5M/O5mCnM9brZUns4iifGJmcruAg=="
+  "signature": "/sfsVF4SpHbqHi+q/yqGv+3HYgBdrWhwpJGZZKNjOm38WuNj/WEsn8flmEjMuoarBQ6OKAeKCPIC3PCR/5/WCg=="
 }
