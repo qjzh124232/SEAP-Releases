@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.75",
-    "bytes": 194543390,
-    "sha256": "0ba4000c2f37f46dc34b080177c49cf4d2140bee0d7f5b1eb0685653a88fced5",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.75/SEAP-0.1.0-alpha.75-Setup.exe",
-    "notes": "项目说明与资料支持手写 Markdown，或批量导入 MD、TXT、DOCX、XLSX。更新资料前可预览差异；从历史任务可查看当时引用的片段，并下载对应版本的原件。支持从 alpha.72 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.76",
+    "bytes": 194544306,
+    "sha256": "507d38adf57558b3cf12975e55bb016d6089544fec9fb178b8bd9f6951274379",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.76/SEAP-0.1.0-alpha.76-Setup.exe",
+    "notes": "项目管理与交办的资料搜索新增“查看上下文”。展开结果可阅读命中段落及前后原文；即使资料随后更新，仍显示搜索命中时的版本。收起后保留搜索词。支持从 alpha.75 应用内手动升级，升级前自动备份。"
   },
-  "signature": "dgZNW4djYJ9HV7ZiiGFGtJztxf6B/cRoP+f7yAgZN2qrk5ot4Is2xOnlXelTUczczuH0O6+3GaAXO5AV8e4WCA=="
+  "signature": "YEdi5xeEJQLv1kT+BasnKHtcfL6KKjly0qMxPRULC7gCWxCvuelhafNaqE/+U5IY3pap6BrbQw+3xwBGVbz0CQ=="
 }
