@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.76",
-    "bytes": 194544306,
-    "sha256": "507d38adf57558b3cf12975e55bb016d6089544fec9fb178b8bd9f6951274379",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.76/SEAP-0.1.0-alpha.76-Setup.exe",
-    "notes": "项目管理与交办的资料搜索新增“查看上下文”。展开结果可阅读命中段落及前后原文；即使资料随后更新，仍显示搜索命中时的版本。收起后保留搜索词。支持从 alpha.75 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.77",
+    "bytes": 194544034,
+    "sha256": "921a75e0171aebee3610f2b8b500e0f9d3dbf50542d48ddb86e5e57807512d93",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.77/SEAP-0.1.0-alpha.77-Setup.exe",
+    "notes": "交办任务时，可直接引用搜索命中的前一段或后一段。加入后超过 4000 字会保留原草稿。项目管理和交办均可下载搜索命中版本的原件，即使资料已更新。支持从 alpha.76 应用内手动升级，升级前自动备份。"
   },
-  "signature": "YEdi5xeEJQLv1kT+BasnKHtcfL6KKjly0qMxPRULC7gCWxCvuelhafNaqE/+U5IY3pap6BrbQw+3xwBGVbz0CQ=="
+  "signature": "7zgXFA1MGXgaGXTCJ7ASD5F0wRFVSf3M7JA8azKWGtLKQy133BGIbZ7RcGtEfiJV+dbV7QW8eKbl7tAUjFlFAQ=="
 }
