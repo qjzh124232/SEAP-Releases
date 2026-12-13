@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.72",
-    "bytes": 194480395,
-    "sha256": "a6986ff43707fc5d0ea8a17924c85ffee2f9e1a7165549f8d7b06f46a1015549",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.72/SEAP-0.1.0-alpha.72-Setup.exe",
-    "notes": "编辑项目技能或通用技能时，切换技能或新建前会提示保留或放弃草稿。取消切换会保留名称和多行步骤；确认切换后，如果目标读取失败，仍可继续编辑原草稿。支持从 alpha.71 在应用内手动升级。"
+    "version": "0.1.0-alpha.75",
+    "bytes": 194543390,
+    "sha256": "0ba4000c2f37f46dc34b080177c49cf4d2140bee0d7f5b1eb0685653a88fced5",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.75/SEAP-0.1.0-alpha.75-Setup.exe",
+    "notes": "项目说明与资料支持手写 Markdown，或批量导入 MD、TXT、DOCX、XLSX。更新资料前可预览差异；从历史任务可查看当时引用的片段，并下载对应版本的原件。支持从 alpha.72 应用内手动升级，升级前自动备份。"
   },
-  "signature": "016GdNGxLJlNJeVLXOJgbVjPXnyv0P6+BCLpu80oVOoWSbo54VsdwOzGJPb+y3XPtM/HCApn91RdM3GKdYUtAQ=="
+  "signature": "dgZNW4djYJ9HV7ZiiGFGtJztxf6B/cRoP+f7yAgZN2qrk5ot4Is2xOnlXelTUczczuH0O6+3GaAXO5AV8e4WCA=="
 }
