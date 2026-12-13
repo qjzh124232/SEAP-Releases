@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.77",
-    "bytes": 194544034,
-    "sha256": "921a75e0171aebee3610f2b8b500e0f9d3dbf50542d48ddb86e5e57807512d93",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.77/SEAP-0.1.0-alpha.77-Setup.exe",
-    "notes": "交办任务时，可直接引用搜索命中的前一段或后一段。加入后超过 4000 字会保留原草稿。项目管理和交办均可下载搜索命中版本的原件，即使资料已更新。支持从 alpha.76 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.78",
+    "bytes": 194543580,
+    "sha256": "780aa354d8bd19aa6df6f8c37c023772f5d0deab863a5745f4c4165e37f022bc",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.78/SEAP-0.1.0-alpha.78-Setup.exe",
+    "notes": "项目管理和交办支持按文件搜索项目资料，每页显示 50 条结果。翻页失败时保留原结果、筛选条件和草稿，可直接重试。资料升版后会提示重新搜索，避免混用版本。支持从 alpha.77 应用内手动升级，升级前自动备份。"
   },
-  "signature": "7zgXFA1MGXgaGXTCJ7ASD5F0wRFVSf3M7JA8azKWGtLKQy133BGIbZ7RcGtEfiJV+dbV7QW8eKbl7tAUjFlFAQ=="
+  "signature": "yTx5MELwOP+dPP34i5J62FyKEzDfZdj88rTLN3QX+Bo5rE27T1TasSsi1XJg3pRWgKJUCppd6kvjGVvkyjVaAg=="
 }
