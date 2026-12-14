@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.79",
-    "bytes": 194544141,
-    "sha256": "d4eb627684e0ca72d332ed37a3ed79348985445ef2d62dfc511b735b6dae7e2a",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.79/SEAP-0.1.0-alpha.79-Setup.exe",
-    "notes": "交办任务时，可跨页、跨文件选择多个资料片段，核对原文、移除或调整顺序后一次加入草稿。同一版本的同一片段自动去重，资料更新后保留已选原文和版本。加入后超过 4000 字会保留原草稿和选择。支持从 alpha.78 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.80",
+    "bytes": 194544213,
+    "sha256": "bca6516edad5ff0fb40c07956129a4d229cc39d225036bd2d493157d81f0f6ae",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.80/SEAP-0.1.0-alpha.80-Setup.exe",
+    "notes": "交办任务时，分批引用项目资料会跳过草稿里已有的片段，保留手动修改的正文。同一段的不同版本可以一起引用。加入前可预览合并后的正文和字数，超过 4000 字时保留草稿和选择。支持从 alpha.79 应用内手动升级，升级前自动备份。"
   },
-  "signature": "BHLChVvyRyaX67e+RpeV7fEKxooStxeUKewqLJ71F4WsI0LawExiWbEelCUTEy+d6K++W4VuFxylTx9EYfwNCQ=="
+  "signature": "0sDtdUNA7W/+492K8qN01bKDknilgIiiBl3Gh209AYQXRLMzMDprcjJpx77eOrVKSkVy/xaaE9yl2hHvj4nDDw=="
 }
