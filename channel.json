@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.80",
-    "bytes": 194544213,
-    "sha256": "bca6516edad5ff0fb40c07956129a4d229cc39d225036bd2d493157d81f0f6ae",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.80/SEAP-0.1.0-alpha.80-Setup.exe",
-    "notes": "交办任务时，分批引用项目资料会跳过草稿里已有的片段，保留手动修改的正文。同一段的不同版本可以一起引用。加入前可预览合并后的正文和字数，超过 4000 字时保留草稿和选择。支持从 alpha.79 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.81",
+    "bytes": 194545275,
+    "sha256": "2e4fcf03e1bbe535ce8566f5a5e87e2f883b5bb7ae696d1e0a501eee3370f66e",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.81/SEAP-0.1.0-alpha.81-Setup.exe",
+    "notes": "项目资料支持按文件名或扩展名筛选，任选两个已保存版本查看新增和移除的片段，并分别下载原件。旧任务可按引用顺序核对当时的原文及前后段。读取失败时保留当前原文和下载链接，可原位重试。支持从 alpha.80 应用内手动升级，升级前自动备份。"
   },
-  "signature": "0sDtdUNA7W/+492K8qN01bKDknilgIiiBl3Gh209AYQXRLMzMDprcjJpx77eOrVKSkVy/xaaE9yl2hHvj4nDDw=="
+  "signature": "2MzxKcwpipcUnSjjp4mEsXoUQKzzQyWXqN1YIAl3BavRq61hwK6UjaTTgSKWRTLXKVcA1ZQLMKF5mWOB/KYiAg=="
 }
