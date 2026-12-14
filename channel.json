@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.78",
-    "bytes": 194543580,
-    "sha256": "780aa354d8bd19aa6df6f8c37c023772f5d0deab863a5745f4c4165e37f022bc",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.78/SEAP-0.1.0-alpha.78-Setup.exe",
-    "notes": "项目管理和交办支持按文件搜索项目资料，每页显示 50 条结果。翻页失败时保留原结果、筛选条件和草稿，可直接重试。资料升版后会提示重新搜索，避免混用版本。支持从 alpha.77 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.79",
+    "bytes": 194544141,
+    "sha256": "d4eb627684e0ca72d332ed37a3ed79348985445ef2d62dfc511b735b6dae7e2a",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.79/SEAP-0.1.0-alpha.79-Setup.exe",
+    "notes": "交办任务时，可跨页、跨文件选择多个资料片段，核对原文、移除或调整顺序后一次加入草稿。同一版本的同一片段自动去重，资料更新后保留已选原文和版本。加入后超过 4000 字会保留原草稿和选择。支持从 alpha.78 应用内手动升级，升级前自动备份。"
   },
-  "signature": "yTx5MELwOP+dPP34i5J62FyKEzDfZdj88rTLN3QX+Bo5rE27T1TasSsi1XJg3pRWgKJUCppd6kvjGVvkyjVaAg=="
+  "signature": "BHLChVvyRyaX67e+RpeV7fEKxooStxeUKewqLJ71F4WsI0LawExiWbEelCUTEy+d6K++W4VuFxylTx9EYfwNCQ=="
 }
