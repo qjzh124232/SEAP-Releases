@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.86",
-    "bytes": 194578083,
-    "sha256": "94d4292ec4e32874817de01d7e6045023b98ed5d81ed37b8dfff0a132b7851f6",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.86/SEAP-0.1.0-alpha.86-Setup.exe",
-    "notes": "项目资料支持按文件名、格式和归档状态筛选，按版本数排序。归档前可查看关联专家版本和任务引用段号，取消归档后恢复检索。可从旧版起草项目说明，或预览后恢复为新版本，保留原件和旧任务引用。可从 alpha.85 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.87",
+    "bytes": 194582063,
+    "sha256": "933f5609e303568ff139fac6879df487a957f3aacc8ca455d440ad78a572a453",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.87/SEAP-0.1.0-alpha.87-Setup.exe",
+    "notes": "项目资料可按专家、任务、段号和版本查找引用，分页查看仍引用旧版的任务和片段数量。支持核对当时的原文、前后段，和目录版逐段对比，下载两版原件。相同正文只出现一次时自动定位，重复或缺失时可手动选段，旧任务引用保持不变。可从 alpha.86 应用内手动升级，升级前自动备份。"
   },
-  "signature": "sMYRw0LL+QCexUpHMnf08jPurpUO5WBd5UV9pSeAer7F2wEknfw3GcKstfliWjy/D/slLeAjieC0li89IvYbDw=="
+  "signature": "IcbKCRIl/DkyEZnvO43usY7OGvyD4/uzr5CqXyCJNzbcK05I2n4+BK0tVXGOxQyA/PstVnHXb/rJzwG/b7G1DA=="
 }
