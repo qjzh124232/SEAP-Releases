@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.83",
-    "bytes": 194562874,
-    "sha256": "5c94cc1f1e58845e9468fb57a3088d7a1627202ff4e2ecd530410c23e9698eb5",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.83/SEAP-0.1.0-alpha.83-Setup.exe",
-    "notes": "项目资料支持按全部关键词或精确短语检索并高亮命中内容。交办时可根据任务目标自动推荐片段，优先查找执行专家关联的资料，预览确认后再加入草稿。新增个人专业 Agent 目录及跨项目汇入核对。可从 alpha.81 直接手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.84",
+    "bytes": 194568507,
+    "sha256": "31d9b121b5f6c3eb63c51a84708daf689d44287cb6c8ece088609107c3d24b29",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.84/SEAP-0.1.0-alpha.84-Setup.exe",
+    "notes": "交办时可查看推荐资料的前后文、批量勾选片段，并在手动搜索和推荐之间保留选择。草稿中可逐条核对引用原文、下载对应版本原件。资料升版后可手选新版段落，预览后替换或移除引用，保留手写修改。可从 alpha.83 应用内手动升级，升级前自动备份。"
   },
-  "signature": "uVDeD+s1olx3XD8yB+2h5z6EdtkH2IFC75bvkgSfiv9bTz/X96Qx+r0wk33z/xXECJ3DJU1jCdf5NUCfs/fuDg=="
+  "signature": "b934TilUQXi2uWbe6lfWsKrlmYSxXumUSSBzjG24zmPVdADv52LYJJlKjlQ17/chHVhm2m4YyJZFtQZsn9U7AA=="
 }
