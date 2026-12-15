@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.84",
-    "bytes": 194568507,
-    "sha256": "31d9b121b5f6c3eb63c51a84708daf689d44287cb6c8ece088609107c3d24b29",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.84/SEAP-0.1.0-alpha.84-Setup.exe",
-    "notes": "交办时可查看推荐资料的前后文、批量勾选片段，并在手动搜索和推荐之间保留选择。草稿中可逐条核对引用原文、下载对应版本原件。资料升版后可手选新版段落，预览后替换或移除引用，保留手写修改。可从 alpha.83 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.85",
+    "bytes": 194570767,
+    "sha256": "aa5fcbede764df1f3b9bed02c992f98a7e163116c4252aecbcf6e99ff2be15cd",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.85/SEAP-0.1.0-alpha.85-Setup.exe",
+    "notes": "项目说明可从预览返回编辑，保存冲突后保留草稿。批量导入支持分批追加、勾选、移除和跳过相同内容。项目管理与交办可在历史版本内查找正文或段落位置，分页查看高亮结果。交办可跨页、跨版本选段并按选择顺序引用。可从 alpha.84 应用内手动升级，升级前自动备份。"
   },
-  "signature": "b934TilUQXi2uWbe6lfWsKrlmYSxXumUSSBzjG24zmPVdADv52LYJJlKjlQ17/chHVhm2m4YyJZFtQZsn9U7AA=="
+  "signature": "GkDDWuz0M3ZdEofuhrUU6FP7ztt74OK5RXHjt3aayDgYd5w9/IevcH29hDPTEfInIW/ou1yMn/+3GpGXtK7jDg=="
 }
