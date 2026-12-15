@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.87",
-    "bytes": 194582063,
-    "sha256": "933f5609e303568ff139fac6879df487a957f3aacc8ca455d440ad78a572a453",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.87/SEAP-0.1.0-alpha.87-Setup.exe",
-    "notes": "项目资料可按专家、任务、段号和版本查找引用，分页查看仍引用旧版的任务和片段数量。支持核对当时的原文、前后段，和目录版逐段对比，下载两版原件。相同正文只出现一次时自动定位，重复或缺失时可手动选段，旧任务引用保持不变。可从 alpha.86 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.88",
+    "bytes": 194584184,
+    "sha256": "4c6dd4fe11be0a3899fae741d21f6181908761232e0ceab5d8903b203b3d73c7",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.88/SEAP-0.1.0-alpha.88-Setup.exe",
+    "notes": "在交办的「引用项目资料 → 草稿已引用」中，可跨文件批量核对新版资料。正文唯一匹配时自动定位，重复或变更段落可对照原文手选。确认前可撤选并预览全文，保留手写改动，拦截重复目标和超过 4000 字的更新。可从 alpha.87 应用内手动升级，升级前自动备份。"
   },
-  "signature": "IcbKCRIl/DkyEZnvO43usY7OGvyD4/uzr5CqXyCJNzbcK05I2n4+BK0tVXGOxQyA/PstVnHXb/rJzwG/b7G1DA=="
+  "signature": "dc2dxA+LkJMvzcu0NXj97bGcL8z0BR8QutbPtEyOlyS08EWioQqTOoIJVzwrqhfP2ngpZgiAcQJ+bdn0PHrdAg=="
 }
