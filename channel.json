@@ -1,11 +1,11 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.1.0-alpha.89",
-    "bytes": 194587546,
-    "sha256": "a8e8bc21bd583fb43b3c7ed932f0281c7454efa1367d1823ff71cbbe4c153213",
-    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.89/SEAP-0.1.0-alpha.89-Setup.exe",
-    "notes": "项目资料支持按新增、更新、相同或失败分批导入，只提交当前筛选中勾选的文件。失败项可批量重新预览，遇到版本冲突可核对后重新选择。最近 12 条保存记录支持回查当时原文、对比上一版和下载保存版原件。可从 alpha.88 应用内手动升级，升级前自动备份。"
+    "version": "0.1.0-alpha.92",
+    "bytes": 194592559,
+    "sha256": "b021b6d19107b666fe9569c25dce0bc479a07d25cbf4fee9eb386d14391bce09",
+    "url": "https://github.com/qjzh124232/SEAP-Releases/releases/download/v0.1.0-alpha.92/SEAP-0.1.0-alpha.92-Setup.exe",
+    "notes": "项目说明支持章节跳转、补齐缺失章节、查找替换预览和撤销。项目资料支持筛选多版本文件、对比最近两版、下载指定版本原件。修复空队列轮询可能误拦截升级的问题。可从 alpha.89 直接手动升级，升级前自动备份。如旧版仍提示后台忙，请确认任务已结束，退出 SEAP 后用完整安装包覆盖原目录。"
   },
-  "signature": "FQr1OuRU94RqbrEjBSp9IMj2LbXq8OS3SEbCpFQP/ASYEXmusUs91k/6qeZKVjcmWGvPHGzlL7HJnACEPqYKDQ=="
+  "signature": "KC0JhpwP+mYMGTyIPO8D5S76Fq7X8SY3PRNa2rHjumpKW9xco5l337Aekz8R2e0+6VH++1iu834o/Tp526CSAA=="
 }
